@@ -1,0 +1,31 @@
+{
+    "image2": {
+        "data": "hwQUABAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAO4AAADuHu7u1g4A4P4S/9327u7uIh/f3WG28hEuEv/dEbZCES4S391htu7uIhIf0WG2DuDyEr/bYbbu4C8S/91htkLgLhLf3WG24gDuHu7u9u7uAAAAAODWDgAAAAAAAO4AAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA",
+        "mimeType": "image/x-mkcd-f4",
+        "displayName": "papa noel"
+    },
+    "image1": {
+        "data": "hwQQABAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAACwuwAAsLsAABuhCwAbsQuwq7u7sBERuxsaGqqwsRuxqhEaG7CxFruhERG7ABuxsboaGqoAsBG7G6G7GwAAuwuwGguwAAC7u7uxCwAAsKqqqv+/AACrqqqquwsAALC7u7sAAAAAAAAAAAAAAA==",
+        "mimeType": "image/x-mkcd-f4",
+        "displayName": "esqueleto_fijo"
+    },
+    "anim2": {
+        "namespace": "myAnimations",
+        "id": "anim2",
+        "mimeType": "application/mkcd-animation",
+        "data": "YzgwMDEwMDAxMDAwMDIwMDAwMDAwMDFlZTEwMDAwMDAwMDAwZTAxZWUxZWUwZTAwMDAwMGVlZTIyZWYyZWUwMDAwMDBmZTIyMjIyZmUyMDAwMDAwMmUyZjIyMjJlMjAwMDAwMDExMTExMTExMTEwMDAwMDBmZWZmZmZmZmVmMDAwMDAwZmVmZDFkZmJlZDAwMDAwMGRlZGQxZGRiZWQwMDAwMDBkZWRkZGRkZGVkMGUwMGUwNjYxMTExMTE2MWU2MDBlMGZkMTY2NjY2ZjZlZDAwMDBlZTY2NjY2NmU2MGUwMDAwZTBiYmJiYmJlYjAwMDAwMGUwMjJlZTJlZTIwMDAwMDBlMDRmMGU0ZWVlMDAwMDAwMDAxYmIxMDAwMDAwMDAwMGIwMWJiMWJiMGIwMDAwMDBiYmIyMmJmMmJiMDAwMDAwZmIyMjIyMmZiMjAwMDAwMDJiMmYyMjIyYjIwMDAwMDAxMTExMTExMTExMDAwMDAwZmJmZmZmZmZiZjAwMDAwMGRiZGYxZmRiYmYwMDAwMDBkYmRkMWRkYmJkMDAwMDAwZGJkZGRkZGRiZDBiMDBiMDY2MTExMTExNjFiNjAwYjBmZDE2NjY2NmY2YmQwMDAwYmI2NjY2NjZiNjBiMDAwMGIwYmJiYmJiYmIwMDAwMDAwMGIwMjIwYjAwMDAwMDAwMDBiMGY0MGIwMDAw",
+        "displayName": "myAnim0"
+    },
+    "anim1": {
+        "namespace": "myAnimations",
+        "id": "anim1",
+        "mimeType": "application/mkcd-animation",
+        "data": "YzgwMDEwMDAxMDAwMDIwMDAwMDAwMDAwMDAwMDAwMDAwMDAwYjBiYjAwMDAwMDAwMDAwMDFiMTEwYjAwYjAwMDAwYjAxMWJiYjEwMGFiMGIwMGIwMTE2YjExYmJhYTBiMDBiMDFiMTExYmJiYWEwYjAwMDBiYmIxYjFiYmFhMGIwMDAwYjBiYmJiYjBhYTBiMDAwMGIwMWFiYWIwYWEwYjAwMDAxYmFhMWJiYmFhMGIwMGIwYWIxMTFhMWFiZjAwMDAxYjFhMTFhMWIxYmYwMDAwMWJhYjFhYmFiYmJmMDAwMGFiMWIxMWIxMDAwYjAwMDBiMGFiYmJiYTAwMDAwMDAwMDBhYmIxMWEwYjAwMDAwMDAwMDAwMDAwMDAwMDAwMDAwMDAwMDAwMDAwMDAwMDAwMDBiMGJiMDAwMDAwMDAwMDAwMWIxMTBiMDBiMDAwMDBiMDExYmJiMTAwYWIwYjAwYjAxMTZiMTFiYmFhMGIwMGIwMWIxMTFiYmJhYTBiMDAwMGJiYjFiMWJiYWEwYjAwMDBiMGJiYmJiMGFhMGIwMDAwMWJhYTFiYmJhYTBiMDBiMGFiMTExYTFhYmYwMDAwMWIxYTExYTFiMWJmMDAwMDFiYWIxYWJhYmJiZjAwMDBhYjFiMTFiMTAwMGIwMDAwYjBiMGExYmIwMDAwMDAwMDAwMDBhYmJhMDAwMDAw",
+        "displayName": "myAnim"
+    },
+    "*": {
+        "mimeType": "image/x-mkcd-f4",
+        "dataEncoding": "base64",
+        "namespace": "myImages"
+    }
+}
