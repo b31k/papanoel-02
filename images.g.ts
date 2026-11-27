@@ -83,7 +83,43 @@ namespace myImages {
 . . . . . . . b 2 2 b . . . . . 
 . . . . . . . b 4 f b . . . . . 
 `];
-            case "myAnim":
+            case "myAnim_izq":
+            case "anim3":return [img`
+. . . . . . . . . . . . . . . . 
+. . . . . . . . b b b . . . . . 
+. . b . . . . b 1 1 1 b . . . . 
+. b a b . . b 1 b b 1 1 b . . . 
+. b a a b b 1 1 6 b 1 1 b . . . 
+. b a a b b 1 b 1 1 1 b b . . . 
+. b a a b b b 1 b 1 b b . . . . 
+. b a a b . b b b b b . . . . . 
+. b a a b . b a 1 a b . . . . . 
+. b a a b b 1 b a a 1 b . . . . 
+. . b f 1 a 1 a 1 1 a b b . . . 
+. . b f b 1 a 1 1 1 1 a 1 b . . 
+. . b f b b b a 1 a a b 1 b . . 
+. . . b . . b 1 1 1 1 b a b . . 
+. . . . . . b a b b a b b . . . 
+. . . . . b 1 a b 1 a b . . . . 
+`, img`
+. . . . . . . . . . . . . . . . 
+. . . . . . . . . . . . . . . . 
+. . . . . . . . b b b . . . . . 
+. . b . . . . b 1 1 1 b . . . . 
+. b a b . . b 1 b b 1 1 b . . . 
+. b a a b b 1 1 6 b 1 1 b . . . 
+. b a a b b 1 b 1 1 1 b b . . . 
+. b a a b b b 1 b 1 b b . . . . 
+. b a a b . b b b b b . . . . . 
+. b a a b b 1 b a a 1 b . . . . 
+. . b f 1 a 1 a 1 1 a b b . . . 
+. . b f b 1 a 1 1 1 1 a 1 b . . 
+. . b f b b b a 1 a a b 1 b . . 
+. . . b . . b 1 1 1 1 b a b . . 
+. . . . . . b b a 1 b . b . . . 
+. . . . . . b a a b . . . . . . 
+`];
+            case "myAnim_dere":
             case "anim1":return [img`
 . . . . . . . . . . . . . . . . 
 . . . . . b b b . . . . . . . . 
